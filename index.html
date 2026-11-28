@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ID Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Student ID Card Generator</h1>
+
+    <div class="form">
+        <input type="text" id="college" placeholder="College Name">
+        <input type="text" id="name" placeholder="Student Name">
+        <input type="text" id="roll" placeholder="Roll Number">
+        <input type="text" id="course" placeholder="Course">
+        <input type="email" id="email" placeholder="Email">
+        <input type="text" id="phone" placeholder="Phone Number">
+
+        <label>Upload Student Photo</label>
+        <input type="file" id="photo" accept="image/*">
+
+        <button onclick="generateCard()">Generate ID Card</button>
+    </div>
+
+    <div class="id-card" id="idCard">
+
+        <div class="card-header">
+            <h2 id="cCollege">ABC COLLEGE</h2>
+            <p>STUDENT IDENTITY CARD</p>
+        </div>
+
+        <div class="profile">
+            <img id="cPhoto"
+                 src="https://via.placeholder.com/120"
+                 alt="Student Photo">
+        </div>
+
+        <div class="card-details">
+            <h2 id="cName">Student Name</h2>
+
+            <p><b>Roll No:</b> <span id="cRoll">0000</span></p>
+            <p><b>Course:</b> <span id="cCourse">BCA</span></p>
+            <p><b>Email:</b> <span id="cEmail">example@gmail.com</span></p>
+            <p><b>Phone:</b> <span id="cPhone">0000000000</span></p>
+        </div>
+
+        <div class="card-footer">
+            <p>VALID STUDENT ID CARD</p>
+        </div>
+
+    </div>
+
+    <button class="download" onclick="downloadCard()">
+        Download ID Card
+    </button>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
